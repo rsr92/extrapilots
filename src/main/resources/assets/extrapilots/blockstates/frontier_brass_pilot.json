@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "extrapilots:block/pilots/brass_pilot"
+    },
+    "facing=east": {
+      "model": "extrapilots:block/pilots/brass_pilot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "extrapilots:block/pilots/brass_pilot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "extrapilots:block/pilots/brass_pilot",
+      "y": 270
+    }
+  }
+}

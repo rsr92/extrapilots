@@ -34,6 +34,44 @@ public class ModBlocks {
     public static final DeferredBlock<Block> FRONTIER_METAL_PILOT = registerBlock("frontier_metal_pilot",
             () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
 
+    public static final DeferredBlock<Block> FRONTIER_ANDESITE_PILOT = registerBlock("frontier_andesite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+
+    public static final DeferredBlock<Block> FRONTIER_BRASS_PILOT = registerBlock("frontier_brass_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+
+    public static final DeferredBlock<Block> FRONTIER_COPPER_PILOT = registerBlock("frontier_copper_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    // Polished Pilots
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_ANDESITE_PILOT = registerBlock("frontier_polished_andesite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_GRANITE_PILOT = registerBlock("frontier_polished_granite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_DIORITE_PILOT = registerBlock("frontier_polished_diorite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_DEEPSLATE_PILOT = registerBlock("frontier_polished_deepslate_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_DRIPSTONE_PILOT = registerBlock("frontier_polished_dripstone_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_TUFF_PILOT = registerBlock("frontier_polished_tuff_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_CALCITE_PILOT = registerBlock("frontier_polished_calcite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_LIMESTONE_PILOT = registerBlock("frontier_polished_limestone_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_SCORIA_PILOT = registerBlock("frontier_polished_scoria_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_SCORCHIA_PILOT = registerBlock("frontier_polished_scorchia_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_CRIMSITE_PILOT = registerBlock("frontier_polished_crimsite_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_OCHRUM_PILOT = registerBlock("frontier_polished_ochrum_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_VERIDIUM_PILOT = registerBlock("frontier_polished_veridium_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+    public static final DeferredBlock<Block> FRONTIER_POLISHED_ASURINE_PILOT = registerBlock("frontier_polished_asurine_pilot",
+            () -> new PilotBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).noOcclusion()));
+
     public static void register(IEventBus modEventBus) {
         BLOCKS.register(modEventBus);
     }

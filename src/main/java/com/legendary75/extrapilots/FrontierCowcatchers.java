@@ -1,6 +1,7 @@
 package com.legendary75.extrapilots;
 
 import com.legendary75.extrapilots.blocks.ModBlocks;
+import com.legendary75.extrapilots.creative_tabs.ModCreativeTabs;
 import com.legendary75.extrapilots.items.ModItems;
 import org.slf4j.Logger;
 
@@ -52,6 +53,9 @@ public class FrontierCowcatchers {
 
         // Register the Deferred Register to the mod event bus so items get registered
         ModItems.register(modEventBus);
+
+        // Register the Deferred Register to the mod event bus so items get registered
+        ModCreativeTabs.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (FrontierCowcatchers) to respond directly to events.

@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "extrapilots:models/block/pilots/polished_ochrum_pilot.obj",
+  "flip_v": true
+}

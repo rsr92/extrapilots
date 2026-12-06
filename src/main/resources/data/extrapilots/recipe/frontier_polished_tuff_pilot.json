@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "bellsandwhistles:polished_tuff_pilot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extrapilots:frontier_polished_tuff_pilot"
+  }
+}

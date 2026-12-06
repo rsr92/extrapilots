@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "bellsandwhistles:metal_pilot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extrapilots:frontier_metal_pilot"
+  }
+}

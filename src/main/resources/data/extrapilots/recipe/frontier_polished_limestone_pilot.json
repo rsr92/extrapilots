@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "bellsandwhistles:polished_limestone_pilot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extrapilots:frontier_polished_limestone_pilot"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "extrapilots:models/block/pilots/copper_pilot.obj",
+  "flip_v": true
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "bellsandwhistles:polished_scoria_pilot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extrapilots:frontier_polished_scoria_pilot"
+  }
+}

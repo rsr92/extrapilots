@@ -1,13 +1,22 @@
 {
-  "itemGroup.extrapilots": "Example Mod Tab",
-  "block.extrapilots.example_block": "Example Block",
-  "item.extrapilots.example_item": "Example Item",
+  "creativetab.extrapilots.frontier_cowcatchers": "Frontier Cowcatchers",
 
-  "extrapilots.configuration.title": "Frontier Cowcatchers Configs",
-  "extrapilots.configuration.section.extrapilots.common.toml": "Frontier Cowcatchers Configs",
-  "extrapilots.configuration.section.extrapilots.common.toml.title": "Frontier Cowcatchers Configs",
-  "extrapilots.configuration.items": "Item List",
-  "extrapilots.configuration.logDirtBlock": "Log Dirt Block",
-  "extrapilots.configuration.magicNumberIntroduction": "Magic Number Text",
-  "extrapilots.configuration.magicNumber": "Magic Number"
+  "block.extrapilots.frontier_metal_pilot": "Frontier Metal Pilot",
+  "block.extrapilots.frontier_andesite_pilot": "Frontier Andesite Pilot",
+  "block.extrapilots.frontier_brass_pilot": "Frontier Brass Pilot",
+  "block.extrapilots.frontier_copper_pilot": "Frontier Copper Pilot",
+  "block.extrapilots.frontier_polished_andesite_pilot": "Frontier Polished Andesite Pilot",
+  "block.extrapilots.frontier_polished_asurine_pilot": "Frontier Polished Asurine Pilot",
+  "block.extrapilots.frontier_polished_calcite_pilot": "Frontier Polished Calcite Pilot",
+  "block.extrapilots.frontier_polished_crimsite_pilot": "Frontier Polished Crimsite Pilot",
+  "block.extrapilots.frontier_polished_deepslate_pilot": "Frontier Polished Deepslate Pilot",
+  "block.extrapilots.frontier_polished_diorite_pilot": "Frontier Polished Diorite Pilot",
+  "block.extrapilots.frontier_polished_dripstone_pilot": "Frontier Polished Dripstone Pilot",
+  "block.extrapilots.frontier_polished_granite_pilot": "Frontier Polished Granite Pilot",
+  "block.extrapilots.frontier_polished_limestone_pilot": "Frontier Polished Limestone Pilot",
+  "block.extrapilots.frontier_polished_ochrum_pilot": "Frontier Polished Ochrum Pilot",
+  "block.extrapilots.frontier_polished_scorchia_pilot": "Frontier Polished Scorchia Pilot",
+  "block.extrapilots.frontier_polished_scoria_pilot": "Frontier Polished Scoria Pilot",
+  "block.extrapilots.frontier_polished_tuff_pilot": "Frontier Polished Tuff Pilot",
+  "block.extrapilots.frontier_polished_veridium_pilot": "Frontier Polished Veridium Pilot"
 }

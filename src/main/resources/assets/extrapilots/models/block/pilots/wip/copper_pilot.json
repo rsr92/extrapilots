@@ -1,5 +1,0 @@
-{
-  "loader": "neoforge:obj",
-  "model": "bellsandwhistles:models/block/pilots/copper_pilot.obj",
-  "flip_v": true
-}
