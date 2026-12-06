@@ -1,0 +1,13 @@
+{
+  "itemGroup.extrapilots": "Example Mod Tab",
+  "block.extrapilots.example_block": "Example Block",
+  "item.extrapilots.example_item": "Example Item",
+
+  "extrapilots.configuration.title": "Frontier Cowcatchers Configs",
+  "extrapilots.configuration.section.extrapilots.common.toml": "Frontier Cowcatchers Configs",
+  "extrapilots.configuration.section.extrapilots.common.toml.title": "Frontier Cowcatchers Configs",
+  "extrapilots.configuration.items": "Item List",
+  "extrapilots.configuration.logDirtBlock": "Log Dirt Block",
+  "extrapilots.configuration.magicNumberIntroduction": "Magic Number Text",
+  "extrapilots.configuration.magicNumber": "Magic Number"
+}
