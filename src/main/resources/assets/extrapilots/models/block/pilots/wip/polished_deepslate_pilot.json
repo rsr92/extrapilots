@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "bellsandwhistles:models/block/pilots/polished_deepslate_pilot.obj",
+  "flip_v": true
+}

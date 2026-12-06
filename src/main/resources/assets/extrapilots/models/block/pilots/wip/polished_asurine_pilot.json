@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "bellsandwhistles:models/block/pilots/polished_asurine_pilot.obj",
+  "flip_v": true
+}
