@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "extrapilots:frontier_polished_asurine_pilot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "bellsandwhistles:polished_asurine_pilot"
+  }
+}
