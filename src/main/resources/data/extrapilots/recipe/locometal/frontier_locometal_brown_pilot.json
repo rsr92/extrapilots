@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [ {
+    "type": "neoforge:mod_loaded",
+    "modid": "railways"
+  } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "extrapilots:frontier_metal_pilot"
+    },
+    {
+      "item": "railways:brown_riveted_locometal"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extrapilots:frontier_locometal_brown_pilot"
+  }
+}

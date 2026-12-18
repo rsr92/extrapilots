@@ -1,0 +1,5 @@
+{
+  "loader": "neoforge:obj",
+  "model": "extrapilots:models/block/frontier_locometal/frontier_locometal_pink_pilot.obj",
+  "flip_v": true
+}

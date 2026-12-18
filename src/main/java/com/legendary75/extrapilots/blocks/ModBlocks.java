@@ -2,18 +2,22 @@ package com.legendary75.extrapilots.blocks;
 
 import com.legendary75.extrapilots.FrontierCowcatchers;
 import com.legendary75.extrapilots.items.ModItems;
+import com.simibubi.create.Create;
+import com.simibubi.create.foundation.data.BuilderTransformers;
+import com.simibubi.create.foundation.data.CreateRegistrate;
+import com.tterrag.registrate.util.entry.BlockEntry;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import systems.alexander.bellsandwhistles.block.custom.PilotBlock;
-
 import java.util.function.Supplier;
+
+import static com.simibubi.create.foundation.data.ModelGen.customItemModel;
 
 public class ModBlocks {
 

@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "extrapilots:frontier_metal_pilot",
+    "extrapilots:frontier_andesite_pilot",
+    "extrapilots:frontier_brass_pilot",
+    "extrapilots:frontier_copper_pilot",
+    "extrapilots:frontier_polished_andesite_pilot",
+    "extrapilots:frontier_polished_asurine_pilot",
+    "extrapilots:frontier_polished_calcite_pilot",
+    "extrapilots:frontier_polished_crimsite_pilot",
+    "extrapilots:frontier_polished_deepslate_pilot",
+    "extrapilots:frontier_polished_diorite_pilot",
+    "extrapilots:frontier_polished_dripstone_pilot",
+    "extrapilots:frontier_polished_granite_pilot",
+    "extrapilots:frontier_polished_limestone_pilot",
+    "extrapilots:frontier_polished_ochrum_pilot",
+    "extrapilots:frontier_polished_scorchia_pilot",
+    "extrapilots:frontier_polished_scoria_pilot",
+    "extrapilots:frontier_polished_tuff_pilot",
+    "extrapilots:frontier_polished_veridium_pilot"
+  ]
+}
